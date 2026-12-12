@@ -1,0 +1,1683 @@
+{
+  "schema_version": 1,
+  "source_review_date": "2026-12-12",
+  "verification_scope": "Official documentation review; not runtime testing or feature-parity benchmarking.",
+  "tools": [
+    {
+      "id": "duck-ai",
+      "name": "Duck.ai",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://duck.ai/",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Chat with a selection of hosted models through DuckDuckGo without creating a separate AI account.",
+      "requirements": "Browser; no model API key",
+      "caveat": "Daily usage limits apply; advanced models and higher limits require a DuckDuckGo subscription.",
+      "sources": [
+        "https://duckduckgo.com/duckduckgo-help-pages/duckai",
+        "https://duckduckgo.com/duckduckgo-help-pages/duckai/usage-limits"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs",
+      "start_url": "https://duck.ai/"
+    },
+    {
+      "id": "mistral-vibe-chat",
+      "name": "Mistral Vibe for work",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro",
+        "Jasper"
+      ],
+      "url": "https://mistral.ai/products/vibe/",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Use Mistral's hosted assistant for everyday questions, web searches, and short writing tasks.",
+      "requirements": "Mistral account and browser",
+      "caveat": "Formerly Le Chat; the free plan covers simple tasks, while agents and long-running tasks require Pro.",
+      "sources": [
+        "https://mistral.ai/products/vibe/"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs",
+      "start_url": "https://mistral.ai/products/vibe/"
+    },
+    {
+      "id": "deepseek-app",
+      "name": "DeepSeek App",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://download.deepseek.com/app/",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Use a hosted chat assistant with web search, reasoning, file uploads, and synchronized chat history.",
+      "requirements": "Official mobile app and account",
+      "caveat": "Free consumer app access does not include free DeepSeek API calls; service availability and usage controls apply.",
+      "sources": [
+        "https://api-docs.deepseek.com/news/news250115/",
+        "https://www.deepseek.com/"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs",
+      "start_url": "https://download.deepseek.com/app/"
+    },
+    {
+      "id": "google-ai-studio",
+      "name": "Google AI Studio",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://aistudio.google.com/",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Experiment with eligible Gemini models and prompts in Google's browser-based developer workspace.",
+      "requirements": "Google account in an eligible region",
+      "caveat": "Only selected models have free access, with rate limits; free-tier content may be used to improve Google products.",
+      "sources": [
+        "https://aistudio.google.com/docs/pricing"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs",
+      "start_url": "https://aistudio.google.com/"
+    },
+    {
+      "id": "microsoft-designer",
+      "name": "Microsoft Designer",
+      "category": "images",
+      "replaces": [
+        "Adobe Firefly",
+        "Canva AI",
+        "Midjourney"
+      ],
+      "url": "https://designer.microsoft.com/",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Generate images and social graphics, remove backgrounds, and make visual edits in a browser.",
+      "requirements": "Microsoft account",
+      "caveat": "Free AI creation uses monthly credits; this is a limited hosted plan, with separate Microsoft usage terms.",
+      "sources": [
+        "https://www.microsoft.com/en-us/microsoft-365/microsoft-designer"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs",
+      "start_url": "https://designer.microsoft.com/"
+    },
+    {
+      "id": "adobe-podcast-enhance",
+      "name": "Adobe Podcast Enhance Speech",
+      "category": "voice",
+      "replaces": [
+        "Descript",
+        "ElevenLabs Voice Isolator"
+      ],
+      "url": "https://podcast.adobe.com/enhance",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Upload a spoken-audio recording and download a version with reduced noise and improved speech clarity.",
+      "requirements": "Adobe account and browser",
+      "caveat": "Free: audio only, one file at a time, 30 minutes/file, 500 MB/file, and one hour/day; no strength adjustment.",
+      "sources": [
+        "https://podcast.adobe.com/plans"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs",
+      "start_url": "https://podcast.adobe.com/enhance"
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://openwebui.com/",
+      "repo": "open-webui/open-webui",
+      "access": "self-host",
+      "summary": "Host a browser chat workspace for local models, reusable prompts, document questions, and optional connected tools.",
+      "requirements": "Docker or Python 3.12; Ollama or another compatible model endpoint.",
+      "caveat": "The interface includes no hosted inference; local model quality and speed depend on hardware. Its license has branding conditions.",
+      "sources": [
+        "https://github.com/open-webui/open-webui",
+        "https://github.com/open-webui/open-webui/blob/main/LICENSE"
+      ],
+      "start_url": "https://docs.openwebui.com/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "librechat",
+      "name": "LibreChat",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://www.librechat.ai/",
+      "repo": "LibreChat-AI/LibreChat",
+      "access": "self-host",
+      "summary": "Combine conversations, projects, file context, and configurable agents across local or commercial models in one workspace.",
+      "requirements": "Self-host the Docker stack and configure local endpoints or provider credentials.",
+      "caveat": "Model access, search services, and optional execution infrastructure are separate; commercial API calls remain billable.",
+      "sources": [
+        "https://github.com/LibreChat-AI/LibreChat",
+        "https://www.librechat.ai/docs"
+      ],
+      "start_url": "https://www.librechat.ai/docs",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "jan",
+      "name": "Jan",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://jan.ai/",
+      "repo": "janhq/jan",
+      "access": "local",
+      "summary": "Download models into a desktop assistant for private drafting, brainstorming, conversations, and reusable task-specific assistants.",
+      "requirements": "Windows, macOS, or Linux; download a model that fits available RAM or VRAM.",
+      "caveat": "Local models use disk space and compute; small models may struggle with tasks handled by premium cloud assistants.",
+      "sources": [
+        "https://github.com/janhq/jan",
+        "https://jan.ai/"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "lm-studio",
+      "name": "LM Studio",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://lmstudio.ai/",
+      "repo": null,
+      "access": "local",
+      "summary": "Find and run local models through a desktop chat interface, with document context and a compatible API server.",
+      "requirements": "Windows, macOS, or Linux; sufficient memory and storage for selected models.",
+      "caveat": "The local application is free but proprietary; optional cloud inference and expanded hosted features have paid plans.",
+      "sources": [
+        "https://lmstudio.ai/docs/app",
+        "https://lmstudio.ai/pricing"
+      ],
+      "start_url": "https://lmstudio.ai/docs/app",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "gpt4all",
+      "name": "GPT4All",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "NotebookLM"
+      ],
+      "url": "https://www.nomic.ai/gpt4all",
+      "repo": "nomic-ai/gpt4all",
+      "access": "local",
+      "summary": "Use downloaded models for desktop conversations and ask questions across local document collections without a cloud account.",
+      "requirements": "Desktop application and downloaded model; configure LocalDocs folders for document questions.",
+      "caveat": "Optimized for smaller consumer models; document answers depend on extracted text and do not reproduce NotebookLM audio overviews.",
+      "sources": [
+        "https://github.com/nomic-ai/gpt4all",
+        "https://docs.gpt4all.io/gpt4all_desktop/models.html",
+        "https://docs.gpt4all.io/gpt4all_desktop/settings.html"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "lobehub",
+      "name": "LobeHub",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://lobehub.com/",
+      "repo": "lobehub/lobehub",
+      "access": "self-host",
+      "summary": "Build a personal chat and agent workspace with configurable models, reusable assistants, and integrations for recurring work.",
+      "requirements": "Self-host the application; connect Ollama for local inference or configure a provider.",
+      "caveat": "Formerly Lobe Chat; self-hosting does not include paid model access, and advanced agents need suitable models and integrations.",
+      "sources": [
+        "https://github.com/lobehub/lobehub",
+        "https://lobehub.com/docs/self-hosting/start",
+        "https://lobehub.com/docs/self-hosting/examples/ollama"
+      ],
+      "start_url": "https://lobehub.com/docs/self-hosting/start",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "chatbox",
+      "name": "Chatbox",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro"
+      ],
+      "url": "https://chatboxai.app/",
+      "repo": "chatboxai/chatbox",
+      "access": "local",
+      "summary": "Keep conversations locally in a desktop client that connects to Ollama or your preferred commercial model provider.",
+      "requirements": "Desktop installer; a running Ollama server or an external provider account.",
+      "caveat": "The open client does not include inference; Chatbox's bundled hosted AI service and provider API usage are separate.",
+      "sources": [
+        "https://github.com/chatboxai/chatbox"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "cherry-studio",
+      "name": "Cherry Studio",
+      "category": "chat",
+      "replaces": [
+        "ChatGPT Plus",
+        "Claude Pro",
+        "NotebookLM"
+      ],
+      "url": "https://cherryai.com/",
+      "repo": "CherryHQ/cherry-studio",
+      "access": "local",
+      "summary": "Manage assistants, compare model responses, and consult local knowledge bases from one desktop AI workspace.",
+      "requirements": "Desktop application; connect Ollama, LM Studio, or an external model provider.",
+      "caveat": "Local storage does not make external providers private or free; OCR, search, and agent tools may require additional services.",
+      "sources": [
+        "https://github.com/CherryHQ/cherry-studio"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "vane",
+      "name": "Vane (formerly Perplexica)",
+      "category": "research",
+      "replaces": [
+        "Perplexity Pro"
+      ],
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "repo": "ItzCrazyKns/Vane",
+      "access": "self-host",
+      "summary": "Search the web, academic sources, or discussions and receive cited answers through a self-hosted research interface.",
+      "requirements": "Docker image includes SearXNG; add Ollama or another supported model provider.",
+      "caveat": "A model backend is still required; search-engine availability and local model quality determine coverage and answer quality.",
+      "sources": [
+        "https://github.com/ItzCrazyKns/Vane"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "gpt-researcher",
+      "name": "GPT Researcher",
+      "category": "research",
+      "replaces": [
+        "ChatGPT Plus",
+        "Perplexity Pro"
+      ],
+      "url": "https://gptr.dev/",
+      "repo": "assafelovic/gpt-researcher",
+      "access": "self-host",
+      "summary": "Turn a research question into a sourced report by collecting web evidence and synthesizing findings automatically.",
+      "requirements": "Python 3.12 or Docker; configure chat, embedding, and search providers.",
+      "caveat": "Defaults use billable model and search APIs; Ollama and alternative retrievers need configuration, and research runs consume many calls.",
+      "sources": [
+        "https://github.com/assafelovic/gpt-researcher",
+        "https://docs.gptr.dev/docs/gpt-researcher/llms/running-with-ollama",
+        "https://docs.gptr.dev/docs/gpt-researcher/search-engines"
+      ],
+      "start_url": "https://docs.gptr.dev/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "local-deep-research",
+      "name": "Local Deep Research",
+      "category": "research",
+      "replaces": [
+        "ChatGPT Plus",
+        "Perplexity Pro"
+      ],
+      "url": "https://github.com/LearningCircuit/local-deep-research",
+      "repo": "LearningCircuit/local-deep-research",
+      "access": "self-host",
+      "summary": "Investigate complex questions across web sources, academic papers, and private documents, then produce reports with citations.",
+      "requirements": "Docker Compose or Python; Ollama or a compatible endpoint and a configured search engine.",
+      "caveat": "Deep research can be slow and memory-intensive locally; cloud models and some search integrations introduce usage charges.",
+      "sources": [
+        "https://github.com/LearningCircuit/local-deep-research"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "khoj",
+      "name": "Khoj",
+      "category": "research",
+      "replaces": [
+        "NotebookLM",
+        "Notion AI",
+        "Perplexity Pro"
+      ],
+      "url": "https://khoj.dev/",
+      "repo": "khoj-ai/khoj",
+      "access": "self-host",
+      "summary": "Ask questions across personal documents and the web, with reusable agents and scheduled research in a self-hosted assistant.",
+      "requirements": "Docker or Python server; connect local or commercial models and add your sources.",
+      "caveat": "The self-hosted route requires administration; optional web, image, and hosted model integrations may carry separate costs.",
+      "sources": [
+        "https://github.com/khoj-ai/khoj",
+        "https://docs.khoj.dev/get-started/setup/"
+      ],
+      "start_url": "https://docs.khoj.dev/get-started/setup/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "anythingllm",
+      "name": "AnythingLLM",
+      "category": "documents",
+      "replaces": [
+        "ChatGPT Plus",
+        "NotebookLM"
+      ],
+      "url": "https://anythingllm.com/",
+      "repo": "Mintplex-Labs/anything-llm",
+      "access": "local",
+      "summary": "Organize files into workspaces and chat with their contents using local models in an installable desktop application.",
+      "requirements": "Windows, macOS, or Linux desktop installer; download a local model or connect a provider.",
+      "caveat": "Desktop is for one user; shared deployments need Docker, and local models still require sufficient memory and compute.",
+      "sources": [
+        "https://github.com/Mintplex-Labs/anything-llm",
+        "https://docs.anythingllm.com/installation-desktop/overview",
+        "https://docs.anythingllm.com/installation-desktop/windows"
+      ],
+      "start_url": "https://docs.anythingllm.com/installation-desktop/overview",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "open-notebook",
+      "name": "Open Notebook",
+      "category": "documents",
+      "replaces": [
+        "NotebookLM"
+      ],
+      "url": "https://www.open-notebook.ai/",
+      "repo": "lfnovo/open-notebook",
+      "access": "self-host",
+      "summary": "Collect sources into research notebooks, ask cited questions, transform notes, and generate configurable podcast-style audio discussions.",
+      "requirements": "Docker Compose; configure language and embedding models, plus speech providers for audio features.",
+      "caveat": "Local Ollama covers chat and embeddings, not every speech feature; podcasts can require additional transcription and speech-generation services.",
+      "sources": [
+        "https://github.com/lfnovo/open-notebook"
+      ],
+      "start_url": "https://github.com/lfnovo/open-notebook#-quick-start",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "ragflow",
+      "name": "RAGFlow",
+      "category": "documents",
+      "replaces": [
+        "NotebookLM",
+        "Notion AI"
+      ],
+      "url": "https://ragflow.io/",
+      "repo": "infiniflow/ragflow",
+      "access": "self-host",
+      "summary": "Parse complex documents into searchable datasets and build question-answering chats that link responses back to supporting passages.",
+      "requirements": "Docker Compose; recommended 4 CPU cores, 16 GB RAM, 50 GB disk, plus chat and embedding models.",
+      "caveat": "This is a substantial server stack; local inference needs additional resources, and parsing quality varies with document layout.",
+      "sources": [
+        "https://github.com/infiniflow/ragflow",
+        "https://ragflow.io/docs",
+        "https://github.com/infiniflow/ragflow/blob/main/docs/guides/models/llm_api_key_setup.md"
+      ],
+      "start_url": "https://ragflow.io/docs",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx Community Edition",
+      "category": "documents",
+      "replaces": [
+        "ChatGPT Plus",
+        "NotebookLM",
+        "Notion AI"
+      ],
+      "url": "https://www.onyx.app/",
+      "repo": "onyx-dot-app/onyx",
+      "access": "self-host",
+      "summary": "Connect workplace knowledge sources, search their contents, and ask an assistant to answer using your team's indexed information.",
+      "requirements": "Self-host the service stack; configure connectors, an embedding model, and a chat model.",
+      "caveat": "Community software and enterprise features use different licenses; model usage, infrastructure, and optional search services are separate.",
+      "sources": [
+        "https://github.com/onyx-dot-app/onyx",
+        "https://github.com/onyx-dot-app/onyx/blob/main/LICENSE"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "kotaemon",
+      "name": "kotaemon",
+      "category": "documents",
+      "replaces": [
+        "NotebookLM"
+      ],
+      "url": "https://github.com/Cinnamon/kotaemon",
+      "repo": "Cinnamon/kotaemon",
+      "access": "self-host",
+      "summary": "Chat across document collections and inspect detailed citations with highlighted passages in an integrated PDF preview.",
+      "requirements": "Docker or the provided installation scripts; configure chat and embedding models, including local Ollama options.",
+      "caveat": "Document parsing and indexing take resources; advanced multimodal or GraphRAG workflows add setup and may use paid APIs.",
+      "sources": [
+        "https://github.com/Cinnamon/kotaemon"
+      ],
+      "start_url": "https://cinnamon.github.io/kotaemon/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "appflowy",
+      "name": "AppFlowy Local AI",
+      "category": "writing",
+      "replaces": [
+        "Notion AI"
+      ],
+      "url": "https://appflowy.com/",
+      "repo": "AppFlowy-IO/AppFlowy",
+      "access": "local",
+      "summary": "Write and organize notes, documents, and databases while using local AI to draft, revise, and discuss content.",
+      "requirements": "AppFlowy Desktop and a local Ollama server with a compatible model.",
+      "caveat": "The free path is local AI; hosted AI has trial or paid limits, and cloud collaboration has separate plan restrictions.",
+      "sources": [
+        "https://github.com/AppFlowy-IO/AppFlowy",
+        "https://github.com/AppFlowy-IO/AppFlowy/blob/main/CHANGELOG.md",
+        "https://github.com/AppFlowy-IO/AppFlowy-LAI/blob/main/README.md",
+        "https://appflowy.com/pricing"
+      ],
+      "start_url": "https://appflowy.com/guide/appflowy-local-ai-ollama",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "languagetool",
+      "name": "LanguageTool",
+      "category": "writing",
+      "replaces": [
+        "Grammarly"
+      ],
+      "url": "https://languagetool.org/",
+      "repo": "languagetool-org/languagetool",
+      "access": "self-host",
+      "summary": "Check spelling, grammar, and style across many languages using an open checker connected to supported writing applications.",
+      "requirements": "Run the Java server or an office integration; point supported browser add-ons at the local server.",
+      "caveat": "Self-hosted checks exclude cloud AI rules and synonyms; this replaces proofreading rather than Grammarly's complete generative-writing suite.",
+      "sources": [
+        "https://github.com/languagetool-org/languagetool",
+        "https://dev.languagetool.org/http-server"
+      ],
+      "start_url": "https://dev.languagetool.org/http-server",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "harper",
+      "name": "Harper",
+      "category": "writing",
+      "replaces": [
+        "Grammarly"
+      ],
+      "url": "https://writewithharper.com/",
+      "repo": "Automattic/harper",
+      "access": "local",
+      "summary": "Catch English grammar and spelling issues locally in browsers, notes, and editors without sending prose to a server.",
+      "requirements": "Install a supported browser extension, editor extension, or language-server integration.",
+      "caveat": "English only; it is a local grammar checker and does not supply generative rewriting or marketing-copy workflows.",
+      "sources": [
+        "https://github.com/Automattic/harper",
+        "https://writewithharper.com/docs/integrations"
+      ],
+      "start_url": "https://writewithharper.com/docs/integrations",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "writing-tools",
+      "name": "Writing Tools",
+      "category": "writing",
+      "replaces": [
+        "Grammarly",
+        "Jasper"
+      ],
+      "url": "https://github.com/theJayTea/WritingTools",
+      "repo": "theJayTea/WritingTools",
+      "access": "local",
+      "summary": "Select text in other applications and proofread, rewrite, summarize, change tone, or apply your own editing instructions.",
+      "requirements": "Windows, Linux, or macOS application; connect Ollama or an OpenAI-compatible provider.",
+      "caveat": "Local use needs a separate model; hotkeys may conflict. It covers text editing, not Jasper's brand and campaign management.",
+      "sources": [
+        "https://github.com/theJayTea/WritingTools"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "presenton",
+      "name": "Presenton",
+      "category": "presentations",
+      "replaces": [
+        "Beautiful.ai",
+        "Canva AI",
+        "Gamma"
+      ],
+      "url": "https://presenton.ai/",
+      "repo": "presenton/presenton",
+      "access": "local",
+      "summary": "Generate editable slide decks from prompts or documents, adjust layouts, and export PowerPoint or PDF presentations locally.",
+      "requirements": "Desktop application or Docker; connect Ollama for local generation or bring provider API credentials.",
+      "caveat": "Replaces presentation generation, not Canva's full design suite; image providers may charge separately and local model quality varies.",
+      "sources": [
+        "https://github.com/presenton/presenton"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://cline.bot",
+      "repo": "cline/cline",
+      "access": "byok",
+      "summary": "Agent for IDEs, desktop, and terminal that edits projects, runs commands, browses, and supports local model endpoints.",
+      "requirements": "Supported editor, desktop app, or CLI; model API key or local model server.",
+      "caveat": "The client supplies no unlimited inference; hosted models incur provider charges and local models need suitable hardware.",
+      "sources": [
+        "https://github.com/cline/cline/blob/main/README.md"
+      ],
+      "start_url": "https://docs.cline.bot/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "kilo-code",
+      "name": "Kilo Code",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://kilo.ai",
+      "repo": "Kilo-Org/kilocode",
+      "access": "byok",
+      "summary": "Coding agent with planning, debugging, multi-file edits, terminal tools, and selectable cloud or Ollama models.",
+      "requirements": "VS Code, JetBrains, or CLI; provider access or running Ollama.",
+      "caveat": "Gateway models are usage billed; effective local coding models can require substantial VRAM or unified memory.",
+      "sources": [
+        "https://github.com/Kilo-Org/kilocode/blob/main/README.md",
+        "https://kilo.ai/docs/ai-providers/ollama"
+      ],
+      "start_url": "https://kilo.ai/docs",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "aider",
+      "name": "Aider",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "url": "https://aider.chat",
+      "repo": "Aider-AI/aider",
+      "access": "byok",
+      "summary": "Terminal pair programmer that maps repositories, edits existing projects, commits changes, and runs configured linting or tests.",
+      "requirements": "Python installation; Git project; supported cloud API or local model.",
+      "caveat": "Model access is separate; local model quality and context capacity determine which repository tasks are practical.",
+      "sources": [
+        "https://github.com/Aider-AI/aider/blob/main/README.md"
+      ],
+      "start_url": "https://aider.chat/docs/install.html",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor"
+      ],
+      "url": "https://opencode.ai",
+      "repo": "anomalyco/opencode",
+      "access": "local",
+      "summary": "Terminal and desktop coding agent with build and planning modes, provider choice, and automatic local model discovery.",
+      "requirements": "OpenCode app or CLI; Ollama, LM Studio, vLLM, or provider credentials.",
+      "caveat": "The open client does not include paid provider usage; local models need enough memory and tool-calling capability.",
+      "sources": [
+        "https://github.com/anomalyco/opencode/blob/dev/README.md",
+        "https://opencode.ai/docs/providers/"
+      ],
+      "start_url": "https://opencode.ai/docs/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "goose",
+      "name": "goose",
+      "category": "coding",
+      "replaces": [
+        "Claude Code"
+      ],
+      "url": "https://goose-docs.ai",
+      "repo": "aaif-goose/goose",
+      "access": "local",
+      "summary": "Desktop and terminal agent that performs coding tasks, connects MCP tools, and runs supported local models directly.",
+      "requirements": "Desktop app or CLI; downloaded local model or external provider credentials.",
+      "caveat": "Local inference consumes your hardware; connecting a hosted provider introduces its own usage costs.",
+      "sources": [
+        "https://github.com/aaif-goose/goose/blob/main/README.md"
+      ],
+      "license": "Apache-2.0",
+      "start_url": "https://goose-docs.ai/docs/quickstart",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands Agent Canvas",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Replit"
+      ],
+      "url": "https://openhands.dev",
+      "repo": "OpenHands/OpenHands",
+      "access": "self-host",
+      "summary": "Self-hosted control center that runs OpenHands or compatible coding agents and schedules engineering automations across backends.",
+      "requirements": "Node.js 24+ and uv, or Docker; configured agent and model.",
+      "caveat": "You operate the backend and fund model access; third-party agents may need separate subscriptions or API credentials.",
+      "sources": [
+        "https://github.com/OpenHands/OpenHands/blob/main/README.md"
+      ],
+      "start_url": "https://docs.openhands.dev/openhands/usage/agent-canvas/first-time-setup",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "tabby",
+      "name": "Tabby",
+      "category": "coding",
+      "replaces": [
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://www.tabbyml.com",
+      "repo": "TabbyML/tabby",
+      "access": "self-host",
+      "summary": "Self-hosted coding assistant offering repository-aware completions and chat through editor extensions and an on-premises model server.",
+      "requirements": "Tabby server, supported model and hardware, plus an editor extension.",
+      "caveat": "You provide inference hardware and server maintenance; model size and GPU capacity constrain response quality and latency.",
+      "sources": [
+        "https://github.com/TabbyML/tabby/blob/main/README.md"
+      ],
+      "start_url": "https://tabby.tabbyml.com/docs/getting-started",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "qwen-code",
+      "name": "Qwen Code",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://github.com/QwenLM/qwen-code",
+      "repo": "QwenLM/qwen-code",
+      "access": "byok",
+      "summary": "Coding agent with terminal and editor interfaces, MCP tools, skills, and support for multiple APIs or local models.",
+      "requirements": "Standalone app or Node.js 22+; API credentials or Ollama/vLLM endpoint.",
+      "caveat": "Current Qwen-account sign-in requires Plus or Pro; BYOK usage costs and local hardware remain separate.",
+      "sources": [
+        "https://github.com/QwenLM/qwen-code/blob/main/README.md"
+      ],
+      "start_url": "https://qwenlm.github.io/qwen-code-docs/en/users/configuration/auth/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "category": "coding",
+      "replaces": [
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://zed.dev",
+      "repo": "zed-industries/zed",
+      "access": "local",
+      "summary": "Native code editor with an integrated agent and inline assistant that can use local or self-hosted model servers.",
+      "requirements": "macOS, Linux, or Windows; local model server or provider credentials.",
+      "caveat": "Local models need sufficient compute; Zed-hosted models and external agent subscriptions have separate billing.",
+      "sources": [
+        "https://github.com/zed-industries/zed/blob/main/README.md",
+        "https://zed.dev/docs/ai/use-a-local-model"
+      ],
+      "license": "GPL-3.0-or-later, with Apache-2.0 components where marked",
+      "start_url": "https://zed.dev/docs/ai/use-a-local-model",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "pochi",
+      "name": "Pochi",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://github.com/TabbyML/pochi",
+      "repo": "TabbyML/pochi",
+      "access": "byok",
+      "summary": "IDE coding agent that reads and edits projects, executes commands, and isolates concurrent tasks in Git worktrees.",
+      "requirements": "VS Code-compatible editor; supported provider API key or self-hosted model.",
+      "caveat": "BYOK needs no Pochi account, but provider inference or self-hosted compute costs are yours.",
+      "sources": [
+        "https://github.com/TabbyML/pochi/blob/main/README.md"
+      ],
+      "license": "Apache-2.0",
+      "start_url": "https://docs.getpochi.com/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "antigravity-cli",
+      "name": "Antigravity CLI",
+      "category": "coding",
+      "replaces": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "url": "https://antigravity.google/product/antigravity-cli/",
+      "repo": null,
+      "access": "free-tier",
+      "summary": "Google's terminal coding agent accepts natural-language development tasks and coordinates background subagents through a configurable interface.",
+      "requirements": "Supported computer and Google account; install the Antigravity CLI.",
+      "caveat": "The proprietary individual tier has a weekly baseline quota and restricted model access; higher allowances require paid plans.",
+      "sources": [
+        "https://antigravity.google/product/antigravity-cli/",
+        "https://antigravity.google/pricing/"
+      ],
+      "start_url": "https://antigravity.google/download",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "bolt-diy",
+      "name": "bolt.diy",
+      "category": "app-builders",
+      "replaces": [
+        "Bolt",
+        "Lovable",
+        "Replit",
+        "v0"
+      ],
+      "url": "https://bolt.diy",
+      "repo": "stackblitz-labs/bolt.diy",
+      "access": "self-host",
+      "summary": "Browser development workspace that generates full-stack web apps with a code editor, terminal, live preview, and selectable models.",
+      "requirements": "Desktop release or Node.js 22.12+ and pnpm; provider credentials or local endpoint.",
+      "caveat": "Model usage and hosting are separate; WebContainers has enterprise commercial terms, and development now focuses on maintenance.",
+      "sources": [
+        "https://github.com/stackblitz-labs/bolt.diy/blob/main/README.md"
+      ],
+      "license": "MIT; WebContainers API has separate commercial terms",
+      "start_url": "https://stackblitz-labs.github.io/bolt.diy/",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "dyad",
+      "name": "Dyad",
+      "category": "app-builders",
+      "replaces": [
+        "Bolt",
+        "Lovable",
+        "v0"
+      ],
+      "url": "https://www.dyad.sh",
+      "repo": "dyad-sh/dyad",
+      "access": "byok",
+      "summary": "Local desktop app builder that generates applications on your computer using model API keys you control.",
+      "requirements": "macOS or Windows desktop; supported model API key.",
+      "caveat": "The base app does not fund model usage; Pro code has a separate fair-source license.",
+      "sources": [
+        "https://github.com/dyad-sh/dyad/blob/main/README.md"
+      ],
+      "license": "Apache-2.0 outside src/pro; Functional Source License 1.1 Apache 2.0 for src/pro",
+      "start_url": "https://www.dyad.sh/#download",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "n8n",
+      "name": "n8n Community Edition",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://n8n.io",
+      "repo": "n8n-io/n8n",
+      "access": "self-host",
+      "summary": "Visual workflow platform combining app integrations, code steps, AI models, and multi-step agents on your own server.",
+      "requirements": "Docker host; service credentials and model provider or local model endpoint.",
+      "caveat": "Community Edition is free to self-host but source-available; infrastructure, model calls, and some team features cost extra.",
+      "sources": [
+        "https://github.com/n8n-io/n8n/blob/master/README.md",
+        "https://docs.n8n.io/deploy/host-n8n/community-edition-features.md"
+      ],
+      "license": "Sustainable Use License; enterprise code under n8n Enterprise License",
+      "start_url": "https://docs.n8n.io/deploy/host-n8n/community-edition-features.md",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "activepieces",
+      "name": "Activepieces Community Edition",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://www.activepieces.com",
+      "repo": "activepieces/activepieces",
+      "access": "self-host",
+      "summary": "No-code automation builder with app connectors, AI steps, branching, approvals, and extensible TypeScript integration pieces.",
+      "requirements": "Docker Compose v2; PostgreSQL and Redis; at least 2 vCPU and 4 GB RAM.",
+      "caveat": "You manage hosting and connected model costs; enterprise features use a commercial license.",
+      "sources": [
+        "https://github.com/activepieces/activepieces/blob/main/README.md",
+        "https://www.activepieces.com/docs/install/options/docker-compose.md"
+      ],
+      "license": "MIT Community Edition; commercial enterprise features",
+      "start_url": "https://www.activepieces.com/docs/install/overview",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "dify",
+      "name": "Dify",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://dify.ai",
+      "repo": "langgenius/dify",
+      "access": "self-host",
+      "summary": "Visual LLM application platform combining workflows, retrieval pipelines, agents, model management, and APIs for integrating generated applications.",
+      "requirements": "Docker Compose; at least 2 CPU cores and 4 GiB RAM; model endpoint.",
+      "caveat": "Focuses on AI applications; model and infrastructure costs remain, with additional license conditions for multi-tenant services and branding.",
+      "sources": [
+        "https://github.com/langgenius/dify/blob/main/README.md",
+        "https://github.com/langgenius/dify/blob/main/LICENSE"
+      ],
+      "license": "Dify license: Apache-2.0 with additional multi-tenant and branding conditions",
+      "start_url": "https://docs.dify.ai/getting-started/install-self-hosted",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "langflow",
+      "name": "Langflow",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://www.langflow.org",
+      "repo": "langflow-ai/langflow",
+      "access": "local",
+      "summary": "Visual agent and workflow builder with a testing playground, customizable Python components, and API or MCP deployment.",
+      "requirements": "Desktop app or Python 3.11–3.14 with uv; model and tool credentials.",
+      "caveat": "Workflow execution still needs model access and suitable compute; it specializes in AI flows rather than every business integration.",
+      "sources": [
+        "https://github.com/langflow-ai/langflow/blob/main/README.md",
+        "https://github.com/langflow-ai/langflow/blob/main/LICENSE"
+      ],
+      "license": "MIT",
+      "start_url": "https://www.langflow.org/desktop",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "sim",
+      "name": "Sim",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://sim.ai",
+      "repo": "simstudioai/sim",
+      "access": "self-host",
+      "summary": "Workflow workspace for building visual AI agents, connecting business tools, managing knowledge, and scheduling monitored automation runs.",
+      "requirements": "Node.js 20+ and Docker; PostgreSQL stack; model API key or local model.",
+      "caveat": "Self-hosting requires operating the stack and funding models; enterprise governance features have separate plan terms.",
+      "sources": [
+        "https://github.com/simstudioai/sim/blob/main/README.md",
+        "https://github.com/simstudioai/sim/blob/main/LICENSE"
+      ],
+      "license": "Apache-2.0",
+      "start_url": "https://docs.sim.ai/platform/self-hosting",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "windmill",
+      "name": "Windmill",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://www.windmill.dev",
+      "repo": "windmill-labs/windmill",
+      "access": "self-host",
+      "summary": "Code-first platform that turns scripts into scheduled workflows, APIs, interfaces, and AI agents using shared workers.",
+      "requirements": "Docker Compose or Kubernetes; PostgreSQL; worker compute and model credentials.",
+      "caveat": "You operate servers and pay model costs; packaged Community use has quotas and commercial-service restrictions.",
+      "sources": [
+        "https://github.com/windmill-labs/windmill/blob/main/README.md"
+      ],
+      "license": "AGPLv3 source builds without enterprise flag; packaged Community Edition has separate terms",
+      "start_url": "https://www.windmill.dev/docs/advanced/self_host",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "kestra",
+      "name": "Kestra",
+      "category": "automation",
+      "replaces": [
+        "Make",
+        "Zapier"
+      ],
+      "url": "https://kestra.io",
+      "repo": "kestra-io/kestra",
+      "access": "self-host",
+      "summary": "Workflow orchestrator with visual and YAML editing, schedules, event triggers, AI agent tasks, and model-agnostic integrations.",
+      "requirements": "Docker or another supported host; storage, service credentials, and model endpoint.",
+      "caveat": "Production operations and model usage are yours; enterprise governance capabilities require a paid edition.",
+      "sources": [
+        "https://github.com/kestra-io/kestra/blob/develop/README.md",
+        "https://github.com/kestra-io/kestra/blob/develop/LICENSE"
+      ],
+      "license": "Apache-2.0",
+      "start_url": "https://kestra.io/docs/quickstart",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "category": "images",
+      "replaces": [
+        "Adobe Firefly",
+        "Leonardo AI",
+        "Midjourney"
+      ],
+      "url": "https://www.comfy.org/",
+      "repo": "Comfy-Org/ComfyUI",
+      "access": "local",
+      "summary": "Build reusable node workflows for local image generation, editing, and model experimentation with extensive community integrations.",
+      "requirements": "Windows, Linux, or macOS; download compatible models; GPU strongly preferred.",
+      "caveat": "Free local inference uses your hardware; cloud hosting and partner API nodes can cost money, and each model has separate terms.",
+      "sources": [
+        "https://github.com/Comfy-Org/ComfyUI"
+      ],
+      "start_url": "https://github.com/Comfy-Org/ComfyUI",
+      "license": "GPL-3.0 code; model licenses vary",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "invokeai",
+      "name": "InvokeAI",
+      "category": "images",
+      "replaces": [
+        "Adobe Firefly",
+        "Leonardo AI",
+        "Midjourney"
+      ],
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "repo": "invoke-ai/InvokeAI",
+      "access": "local",
+      "summary": "Generate and edit images on a layered canvas with masking, regional prompts, asset boards, and reusable node workflows.",
+      "requirements": "Windows, Linux, or macOS; supported GPU; VRAM depends on the chosen model.",
+      "caveat": "The community application runs locally for free; hosted providers bill your account, and downloaded models carry their own licenses.",
+      "sources": [
+        "https://github.com/invoke-ai/InvokeAI"
+      ],
+      "start_url": "https://github.com/invoke-ai/InvokeAI",
+      "license": "Apache-2.0 code; model licenses vary",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "krita-ai-diffusion",
+      "name": "Krita AI Diffusion",
+      "category": "images",
+      "replaces": [
+        "Adobe Firefly",
+        "Leonardo AI"
+      ],
+      "url": "https://github.com/Acly/krita-ai-diffusion",
+      "repo": "Acly/krita-ai-diffusion",
+      "access": "local",
+      "summary": "Paint with generative fill, outpainting, live previews, control layers, and upscaling directly inside the free Krita drawing application.",
+      "requirements": "Krita 5.2+ and a local ComfyUI backend; 6 GB NVIDIA VRAM recommended.",
+      "caveat": "The local route requires model downloads and suitable hardware; the optional managed cloud service has separate pricing.",
+      "sources": [
+        "https://github.com/Acly/krita-ai-diffusion"
+      ],
+      "start_url": "https://github.com/Acly/krita-ai-diffusion#getting-started",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "draw-things",
+      "name": "Draw Things",
+      "category": "images",
+      "replaces": [
+        "Adobe Firefly",
+        "Leonardo AI",
+        "Midjourney"
+      ],
+      "url": "https://drawthings.ai/",
+      "repo": null,
+      "access": "local",
+      "summary": "Generate and edit images offline on Apple devices using downloaded models, an expandable canvas, and local LoRA training.",
+      "requirements": "A supported iPhone, iPad, or Mac with enough storage and memory for selected models.",
+      "caveat": "The free edition uses device compute; optional subscriptions exist, and model compatibility, performance, and licensing vary.",
+      "sources": [
+        "https://drawthings.ai/"
+      ],
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "wan-2-2",
+      "name": "Wan 2.2",
+      "category": "video",
+      "replaces": [
+        "Kling",
+        "Runway"
+      ],
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "repo": "Wan-Video/Wan2.2",
+      "access": "local",
+      "summary": "Create videos from text or reference images with downloadable models and workflows for local or self-managed GPU execution.",
+      "requirements": "Python/PyTorch and NVIDIA GPU; official TI2V-5B example requires 24 GB VRAM with offloading.",
+      "caveat": "Free weights do not include compute; official A14B examples need 80 GB VRAM, while optimized integrations have different requirements.",
+      "sources": [
+        "https://github.com/Wan-Video/Wan2.2",
+        "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B"
+      ],
+      "start_url": "https://github.com/Wan-Video/Wan2.2#run-wan22",
+      "license": "Apache-2.0 code and TI2V-5B weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "ltx-2",
+      "name": "LTX-2.5",
+      "category": "video",
+      "replaces": [
+        "Kling",
+        "Runway"
+      ],
+      "url": "https://github.com/Lightricks/LTX-2",
+      "repo": "Lightricks/LTX-2",
+      "access": "local",
+      "summary": "Generate synchronized audio and video from prompts using local inference pipelines, downloadable weights, and optional quantization or offloading.",
+      "requirements": "Python environment and capable GPU; default quick-start models total about 66 GiB of downloads.",
+      "caveat": "Weights use the LTX-2.x Community License, separate from Apache code; entities with at least $10M annual revenue face paid-license requirements.",
+      "sources": [
+        "https://github.com/Lightricks/LTX-2",
+        "https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x",
+        "https://github.com/Lightricks/LTX-Video"
+      ],
+      "start_url": "https://github.com/Lightricks/LTX-2",
+      "license": "Apache-2.0 code; LTX-2.x Community License weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "cogvideox",
+      "name": "CogVideoX",
+      "category": "video",
+      "replaces": [
+        "Kling",
+        "Runway"
+      ],
+      "url": "https://github.com/zai-org/CogVideo",
+      "repo": "zai-org/CogVideo",
+      "access": "local",
+      "summary": "Experiment with local text-to-video and image-to-video generation through official command-line demos, Diffusers integration, and quantized inference options.",
+      "requirements": "Python/PyTorch and compatible GPU; memory needs vary substantially by checkpoint and offloading settings.",
+      "caveat": "The 2B model is Apache-2.0, while 5B models use a separate CogVideoX license; reduced-memory inference trades speed for accessibility.",
+      "sources": [
+        "https://github.com/zai-org/CogVideo"
+      ],
+      "start_url": "https://github.com/zai-org/CogVideo#quick-start",
+      "license": "Apache-2.0 code and 2B weights; separate license for 5B weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "hunyuanvideo-1-5",
+      "name": "HunyuanVideo 1.5",
+      "category": "video",
+      "replaces": [
+        "Kling",
+        "Runway"
+      ],
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+      "repo": "Tencent-Hunyuan/HunyuanVideo-1.5",
+      "access": "local",
+      "summary": "Generate videos from text and images with downloadable Tencent models, including accelerated configurations for compatible consumer graphics cards.",
+      "requirements": "Linux, Python 3.10+, NVIDIA CUDA GPU; official minimum is 14 GB VRAM with offloading.",
+      "caveat": "The Tencent Community License excludes the EU, UK, and South Korea; review territorial and other terms before downloading or deployment.",
+      "sources": [
+        "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+        "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5/blob/main/LICENSE"
+      ],
+      "start_url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5",
+      "license": "Tencent Hunyuan Community License",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "framepack",
+      "name": "FramePack",
+      "category": "video",
+      "replaces": [
+        "Kling",
+        "Runway"
+      ],
+      "url": "https://github.com/lllyasviel/FramePack",
+      "repo": "lllyasviel/FramePack",
+      "access": "local",
+      "summary": "Animate reference images through a local desktop interface that generates video progressively while limiting graphics-memory requirements.",
+      "requirements": "Windows or Linux; supported NVIDIA RTX 30/40/50-series GPU with at least 6 GB VRAM.",
+      "caveat": "Low VRAM does not mean fast rendering; laptop GPUs can take substantial time, and underlying model terms still apply.",
+      "sources": [
+        "https://github.com/lllyasviel/FramePack"
+      ],
+      "start_url": "https://github.com/lllyasviel/FramePack#installation",
+      "license": "Apache-2.0 code; underlying model licenses apply",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "liveportrait",
+      "name": "LivePortrait",
+      "category": "video",
+      "replaces": [
+        "HeyGen",
+        "Synthesia"
+      ],
+      "url": "https://github.com/KlingAIResearch/LivePortrait",
+      "repo": "KlingAIResearch/LivePortrait",
+      "access": "local",
+      "summary": "Transfer motion from a driving video to a portrait image with local inference and facial retargeting controls.",
+      "requirements": "Python, FFmpeg, pretrained models, and CUDA GPU or Apple Silicon; manual environment setup.",
+      "caveat": "This handles portrait animation, not a presenter studio; bundled InsightFace detection models require replacement for commercial use.",
+      "sources": [
+        "https://github.com/KlingAIResearch/LivePortrait",
+        "https://github.com/KlingAIResearch/LivePortrait/blob/main/LICENSE"
+      ],
+      "start_url": "https://github.com/KlingAIResearch/LivePortrait",
+      "license": "MIT code; bundled InsightFace models are non-commercial research only",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "musetalk",
+      "name": "MuseTalk",
+      "category": "video",
+      "replaces": [
+        "HeyGen",
+        "Synthesia"
+      ],
+      "url": "https://github.com/TMElyralab/MuseTalk",
+      "repo": "TMElyralab/MuseTalk",
+      "access": "local",
+      "summary": "Synchronize a face video's lip movements to supplied speech audio using a locally run talking-avatar inference pipeline.",
+      "requirements": "Python/PyTorch, CUDA setup, FFmpeg, and several downloaded model components.",
+      "caveat": "Requires source face video and speech; dependency licenses apply, and the project flags HDTF dataset commercialization questions.",
+      "sources": [
+        "https://github.com/TMElyralab/MuseTalk"
+      ],
+      "start_url": "https://github.com/TMElyralab/MuseTalk#getting-started",
+      "license": "MIT code; component and dataset terms also apply",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "kokoro",
+      "name": "Kokoro",
+      "category": "voice",
+      "replaces": [
+        "ElevenLabs",
+        "Murf",
+        "Speechify"
+      ],
+      "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "repo": "hexgrad/kokoro",
+      "access": "local",
+      "summary": "Turn text into natural speech with a compact downloadable model, multiple preset voices, and a lightweight Python inference library.",
+      "requirements": "Python, Kokoro package, model downloads, and language-specific phonemization dependencies such as espeak-ng.",
+      "caveat": "Provides a speech engine rather than a reading app or voiceover studio; language and preset-voice coverage are finite.",
+      "sources": [
+        "https://huggingface.co/hexgrad/Kokoro-82M",
+        "https://github.com/hexgrad/kokoro"
+      ],
+      "start_url": "https://github.com/hexgrad/kokoro#usage",
+      "license": "Apache-2.0 weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "piper",
+      "name": "Piper",
+      "category": "voice",
+      "replaces": [
+        "ElevenLabs",
+        "Murf",
+        "Speechify"
+      ],
+      "url": "https://github.com/OHF-Voice/piper1-gpl",
+      "repo": "OHF-Voice/piper1-gpl",
+      "access": "local",
+      "summary": "Run fast neural speech synthesis locally through command-line tools, a Python API, or a small self-managed web server.",
+      "requirements": "Install piper-tts and download a suitable voice model plus its configuration.",
+      "caveat": "Voice rights vary and may depend on earlier training datasets; inspect each MODEL_CARD and lineage before commercial use or redistribution.",
+      "sources": [
+        "https://github.com/OHF-Voice/piper1-gpl",
+        "https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md"
+      ],
+      "license": "GPL-3.0-or-later engine; voice rights vary",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "f5-tts",
+      "name": "F5-TTS",
+      "category": "voice",
+      "replaces": [
+        "ElevenLabs",
+        "Murf"
+      ],
+      "url": "https://github.com/SWivid/F5-TTS",
+      "repo": "SWivid/F5-TTS",
+      "access": "local",
+      "summary": "Synthesize speech conditioned on reference audio using a local interface, with tools for voice experimentation and fine-tuning.",
+      "requirements": "Python 3.10+, PyTorch for your device, FFmpeg, model weights, and reference speech.",
+      "caveat": "Official pretrained models use a non-commercial CC-BY-NC license despite the MIT code; local generation still consumes your compute.",
+      "sources": [
+        "https://github.com/SWivid/F5-TTS"
+      ],
+      "start_url": "https://github.com/SWivid/F5-TTS#installation",
+      "license": "MIT code; CC-BY-NC pretrained models",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "openvoice",
+      "name": "OpenVoice",
+      "category": "voice",
+      "replaces": [
+        "ElevenLabs",
+        "Murf"
+      ],
+      "url": "https://github.com/myshell-ai/OpenVoice",
+      "repo": "myshell-ai/OpenVoice",
+      "access": "local",
+      "summary": "Clone a reference speaker's tone and control speech style across languages using a downloadable voice-conversion and synthesis pipeline.",
+      "requirements": "Python environment, downloaded checkpoints, reference speech, and the documented base TTS dependencies.",
+      "caveat": "Requires assembling the documented pipeline; voice cloning and base speech synthesis are separate stages rather than a finished narration editor.",
+      "sources": [
+        "https://github.com/myshell-ai/OpenVoice"
+      ],
+      "start_url": "https://github.com/myshell-ai/OpenVoice#how-to-use",
+      "license": "MIT for OpenVoice V1 and V2",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "cosyvoice",
+      "name": "CosyVoice",
+      "category": "voice",
+      "replaces": [
+        "ElevenLabs",
+        "Murf"
+      ],
+      "url": "https://github.com/QwenAudio/CosyVoice",
+      "repo": "QwenAudio/CosyVoice",
+      "access": "local",
+      "summary": "Generate multilingual speech with reference-voice cloning, pronunciation controls, and streaming options through downloadable models and a local web interface.",
+      "requirements": "Python environment, model and text-frontend downloads; GPU recommended for practical inference or serving.",
+      "caveat": "A developer-oriented stack with multiple dependencies; optimized serving backends have additional hardware and version requirements.",
+      "sources": [
+        "https://github.com/QwenAudio/CosyVoice",
+        "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+      ],
+      "start_url": "https://github.com/QwenAudio/CosyVoice#install",
+      "license": "Apache-2.0 code and Fun-CosyVoice3-0.5B-2512 weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "ace-step",
+      "name": "ACE-Step 1.5",
+      "category": "music",
+      "replaces": [
+        "Suno",
+        "Udio"
+      ],
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "repo": "ACE-Music/ACE-Step-1.5",
+      "access": "local",
+      "summary": "Generate songs from descriptions and lyrics, then experiment with reference audio, selective edits, accompaniment, and local customization.",
+      "requirements": "Python 3.11-3.12 and downloaded models; CUDA recommended, with MPS, ROCm, Intel XPU, and CPU routes.",
+      "caveat": "Local generation needs your hardware and model storage; speed depends on device, duration, model configuration, and generation settings.",
+      "sources": [
+        "https://github.com/ACE-Music/ACE-Step-1.5",
+        "https://huggingface.co/ACE-Music/Ace-Step1.5"
+      ],
+      "start_url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "license": "MIT code and Ace-Step1.5 model weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "yue",
+      "name": "YuE2",
+      "category": "music",
+      "replaces": [
+        "Suno",
+        "Udio"
+      ],
+      "url": "https://github.com/multimodal-art-projection/YuE",
+      "repo": "multimodal-art-projection/YuE",
+      "access": "local",
+      "summary": "Turn lyrics and a style prompt into a composed song with vocals, accompaniment, and an editable musical plan.",
+      "requirements": "Linux, Python 3.12, and NVIDIA GPU with BF16 support and 24 GB VRAM.",
+      "caveat": "Model weights have a separate license: individuals receive specified output-monetization permission, while companies need a commercial agreement for commercial use.",
+      "sources": [
+        "https://github.com/multimodal-art-projection/YuE",
+        "https://github.com/multimodal-art-projection/YuE/blob/main/MODEL_LICENSE"
+      ],
+      "start_url": "https://github.com/multimodal-art-projection/YuE#quick-start",
+      "license": "Apache-2.0 code; CC-BY-NC weights with additional individual-creator permission",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "musicgen",
+      "name": "MusicGen",
+      "category": "music",
+      "replaces": [
+        "Suno",
+        "Udio"
+      ],
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "repo": "facebookresearch/audiocraft",
+      "access": "local",
+      "summary": "Generate musical ideas from text or melody references with Meta's downloadable models and the AudioCraft Python toolkit.",
+      "requirements": "Python/PyTorch and GPU; official guide recommends 16 GB VRAM, with smaller models for shorter clips.",
+      "caveat": "Weights are CC-BY-NC 4.0 for non-commercial use; this music-generation toolkit does not provide a polished lyric-to-song subscription workflow.",
+      "sources": [
+        "https://github.com/facebookresearch/audiocraft",
+        "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md"
+      ],
+      "start_url": "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md",
+      "license": "MIT code; CC-BY-NC-4.0 model weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "stable-audio-open",
+      "name": "Stable Audio Open",
+      "category": "music",
+      "replaces": [
+        "Suno",
+        "Udio"
+      ],
+      "url": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+      "repo": "Stability-AI/stable-audio-tools",
+      "access": "local",
+      "summary": "Generate short stereo sound effects, textures, and musical samples from text through downloadable weights and local Python inference.",
+      "requirements": "Python/PyTorch, stable-audio-tools or Diffusers, model downloads, and accepted Hugging Face model terms.",
+      "caveat": "Outputs are limited to 47 seconds and lack realistic vocals; commercial use follows a separate Stability license with eligibility conditions.",
+      "sources": [
+        "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+        "https://stability.ai/license"
+      ],
+      "start_url": "https://huggingface.co/stabilityai/stable-audio-open-1.0#usage",
+      "license": "Stable Audio Community License weights",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "category": "transcription",
+      "replaces": [
+        "Descript",
+        "Otter"
+      ],
+      "url": "https://github.com/openai/whisper",
+      "repo": "openai/whisper",
+      "access": "local",
+      "summary": "Transcribe multilingual audio files and translate speech into English with downloadable recognition models and a simple command-line interface.",
+      "requirements": "Python/PyTorch, FFmpeg, model downloads, and CPU or compatible GPU.",
+      "caveat": "This is a transcription engine rather than a meeting assistant; accuracy and speed vary by language, audio quality, and model size.",
+      "sources": [
+        "https://github.com/openai/whisper"
+      ],
+      "start_url": "https://github.com/openai/whisper#setup",
+      "license": "MIT",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "whisper-cpp",
+      "name": "whisper.cpp",
+      "category": "transcription",
+      "replaces": [
+        "Descript",
+        "Otter"
+      ],
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "repo": "ggml-org/whisper.cpp",
+      "access": "local",
+      "summary": "Run Whisper transcription efficiently on local CPUs, Apple Silicon, and other supported accelerators through a portable C/C++ implementation.",
+      "requirements": "Downloaded converted Whisper model; prebuilt binary or CMake build tools; optional device-specific acceleration.",
+      "caveat": "Primarily a command-line engine and integration toolkit; model downloads, local processing time, and application setup remain your responsibility.",
+      "sources": [
+        "https://github.com/ggml-org/whisper.cpp"
+      ],
+      "start_url": "https://github.com/ggml-org/whisper.cpp#quick-start",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "buzz",
+      "name": "Buzz",
+      "category": "transcription",
+      "replaces": [
+        "Descript",
+        "Otter"
+      ],
+      "url": "https://github.com/chidiwilliams/buzz",
+      "repo": "chidiwilliams/buzz",
+      "access": "local",
+      "summary": "Transcribe audio, video, and microphone input offline in a desktop interface, then review text and export subtitle files.",
+      "requirements": "Windows, Linux, or Apple Silicon Mac; downloadable speech models and adequate local memory.",
+      "caveat": "Local transcription performance depends on hardware; current macOS releases require Apple Silicon, with older builds needed for Intel Macs.",
+      "sources": [
+        "https://github.com/chidiwilliams/buzz"
+      ],
+      "start_url": "https://github.com/chidiwilliams/buzz#installation",
+      "license": "MIT",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "handy",
+      "name": "Handy",
+      "category": "transcription",
+      "replaces": [
+        "Superwhisper",
+        "Wispr Flow"
+      ],
+      "url": "https://handy.computer/",
+      "repo": "cjpais/Handy",
+      "access": "local",
+      "summary": "Dictate into text fields using a keyboard shortcut and offline speech recognition on Windows, macOS, or Linux.",
+      "requirements": "Desktop application, microphone, downloaded recognition model, and operating-system permissions for recording and text insertion.",
+      "caveat": "Recognition quality and latency depend on model and hardware; Wayland users must configure global shortcuts through their desktop environment.",
+      "sources": [
+        "https://github.com/cjpais/Handy"
+      ],
+      "start_url": "https://github.com/cjpais/Handy#quick-start",
+      "license": "MIT",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "vibe",
+      "name": "Vibe",
+      "category": "transcription",
+      "replaces": [
+        "Descript",
+        "Otter"
+      ],
+      "url": "https://github.com/thewh1teagle/vibe",
+      "repo": "thewh1teagle/vibe",
+      "access": "local",
+      "summary": "Batch-transcribe audio and video on your computer, capture system audio, and export transcripts in common document and subtitle formats.",
+      "requirements": "Windows, macOS, or Linux; downloaded speech models; optional GPU acceleration.",
+      "caveat": "Core transcription is local; Claude summaries require separate API access, while local summary analysis requires an Ollama model.",
+      "sources": [
+        "https://github.com/thewh1teagle/vibe"
+      ],
+      "license": "MIT",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX",
+      "category": "transcription",
+      "replaces": [
+        "Descript",
+        "Otter"
+      ],
+      "url": "https://github.com/m-bain/whisperX",
+      "repo": "m-bain/whisperX",
+      "access": "local",
+      "summary": "Produce transcripts with word-level timestamps and optional speaker labels using a local speech-recognition, alignment, and diarization pipeline.",
+      "requirements": "Python, FFmpeg, speech/alignment models; CUDA for GPU acceleration or CPU mode; diarization needs a Hugging Face token.",
+      "caveat": "Diarization requires accepting model terms; overlapping speech remains difficult, and alignment support depends on language-specific models.",
+      "sources": [
+        "https://github.com/m-bain/whisperX"
+      ],
+      "start_url": "https://github.com/m-bain/whisperX",
+      "license": "BSD-2-Clause code; model licenses also apply",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "category": "images",
+      "replaces": [
+        "Topaz Gigapixel"
+      ],
+      "url": "https://upscayl.org/",
+      "repo": "upscayl/upscayl",
+      "access": "local",
+      "summary": "Upscale low-resolution images in a desktop application for Windows, macOS, and Linux.",
+      "requirements": "Desktop app; supported Vulkan-compatible GPU",
+      "caveat": "This is image upscaling, not text-to-image generation; incompatible GPUs and drivers can prevent processing. Upscayl Cloud is separate.",
+      "sources": [
+        "https://github.com/upscayl/upscayl",
+        "https://github.com/upscayl/upscayl/wiki/Compatibility-List"
+      ],
+      "start_url": "https://github.com/upscayl/upscayl#readme",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    },
+    {
+      "id": "whisper-web",
+      "name": "Whisper Web",
+      "category": "transcription",
+      "replaces": [
+        "Descript",
+        "Otter"
+      ],
+      "url": "https://huggingface.co/spaces/Xenova/whisper-web",
+      "repo": "xenova/whisper-web",
+      "access": "local",
+      "summary": "Transcribe audio directly inside a browser using downloaded speech models and local processing.",
+      "requirements": "Modern browser; model download and device memory",
+      "caveat": "A browser transcription demo, not a meeting bot or collaborative editor; large files and slower devices can struggle.",
+      "sources": [
+        "https://github.com/xenova/whisper-web"
+      ],
+      "start_url": "https://huggingface.co/spaces/Xenova/whisper-web",
+      "verified_on": "2026-12-12",
+      "verification": "primary-docs"
+    }
+  ]
+}

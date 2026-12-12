@@ -1,0 +1,30 @@
+name: Suggest an alternative
+description: Add a tool with a clear free route and official evidence.
+title: "[Tool] "
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: Tool and official URL
+    validations:
+      required: true
+  - type: input
+    id: replaces
+    attributes:
+      label: Which paid product and workflow does it replace?
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: Free route, requirements, and limitation
+      description: Include model costs, hardware, quotas, and licensing where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Official sources and date checked
+    validations:
+      required: true
+
